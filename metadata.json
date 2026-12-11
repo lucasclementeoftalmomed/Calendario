@@ -1,0 +1,6 @@
+{
+  "name": "OftalmoMed - Calendário e Escala de Prestadores",
+  "description": "Sistema anual de escala de prestadores (oftalmologistas e optometristas) por unidade, controle de ausências, solicitação de cobertura, métricas de produtividade e relatórios financeiros de diárias para 29 unidades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
